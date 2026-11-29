@@ -26,4 +26,4 @@ Every version, with its notes: the **[releases page](https://github.com/Luvi-io/
 - [Unreal Engine: install the plug-in and get your first render](https://luvi-io.github.io/luw-plugins-releases/unreal.html)
 - [Blender: install the extension and get your first render](https://luvi-io.github.io/luw-plugins-releases/blender.html)
 
-0.1.8 is a test release. This repository holds only the installers and guides; the source code is not here.
+0.1.9 is a test release. This repository holds only the installers and guides; the source code is not here.

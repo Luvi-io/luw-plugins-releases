@@ -1,6 +1,6 @@
 # Luw.ai plugins
 
-Plugins that bring [Luw.ai](https://luw.ai) into SketchUp, Rhino (with Grasshopper), Revit, 3ds Max, Unity, Unreal Engine, Blender and AutoCAD, by Luvi Technologies. Each one opens Luw.ai in a panel next to your model: your view goes in, and the render comes back into the model.
+Plugins that bring [Luw.ai](https://luw.ai) into SketchUp, Rhino (with Grasshopper), Revit, 3ds Max, Unity, Unreal Engine, Blender, AutoCAD and Archicad, by Luvi Technologies. Each one opens Luw.ai in a panel next to your model: your view goes in, and the render comes back into the model.
 
 Each link always downloads the newest version:
 
@@ -14,6 +14,7 @@ Each link always downloads the newest version:
 | Unreal Engine | [`Luw.ai-Unreal.zip`](https://github.com/Luvi-io/luw-plugins-releases/releases/latest/download/Luw.ai-Unreal.zip) | Unreal Engine 5.7, Windows | Unreal Engine 5.7 |
 | Blender | [`Luw.ai-Blender.zip`](https://github.com/Luvi-io/luw-plugins-releases/releases/latest/download/Luw.ai-Blender.zip) | Blender 4.2 and newer, Windows | Blender 4.2 LTS and 5.2 LTS |
 | AutoCAD | [`Luw.ai-AutoCAD.zip`](https://github.com/Luvi-io/luw-plugins-releases/releases/latest/download/Luw.ai-AutoCAD.zip) | AutoCAD 2027, Windows | AutoCAD 2027 |
+| Archicad | [`Luw.ai-Archicad.zip`](https://github.com/Luvi-io/luw-plugins-releases/releases/latest/download/Luw.ai-Archicad.zip) | Archicad 30, Windows | Archicad 30 |
 
 Every version, with its notes: the **[releases page](https://github.com/Luvi-io/luw-plugins-releases/releases)**.
 
@@ -27,5 +28,6 @@ Every version, with its notes: the **[releases page](https://github.com/Luvi-io/
 - [Unreal Engine: install the plug-in and get your first render](https://luvi-io.github.io/luw-plugins-releases/unreal.html)
 - [Blender: install the extension and get your first render](https://luvi-io.github.io/luw-plugins-releases/blender.html)
 - [AutoCAD: install the plug-in and get your first render](https://luvi-io.github.io/luw-plugins-releases/autocad.html)
+- [Archicad: add the add-on and get your first render](https://luvi-io.github.io/luw-plugins-releases/archicad.html)
 
-0.1.11 is a test release. This repository holds only the installers and guides; the source code is not here.
+0.1.12 is a test release. This repository holds only the installers and guides; the source code is not here.

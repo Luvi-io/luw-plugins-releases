@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luw.ai for Archicad</title>
+<meta name="description" content="How to add the Luw.ai add-on to Archicad, design a building by talking to ArchiGPT and make your first AI render.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main>
+
+<header>
+  <div class="brand"><b>Luw.ai</b> · Guide</div>
+  <h1>Luw.ai for Archicad</h1>
+  <p class="lead">Design a building by talking to ArchiGPT and watch it appear in your Archicad project. Then render it, right inside Archicad. No export, no extra app.</p>
+</header>
+
+<figure class="film">
+  <iframe src="https://www.youtube-nocookie.com/embed/Kw3ZdSs0jZ8?rel=0" title="Luw.ai for Archicad" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <figcaption>Luw.ai × Archiagent.ai in Archicad: a hand-drawn plan becomes a furnished, textured villa with a garden, then renders of the view and of every room.</figcaption>
+</figure>
+
+<nav class="toc" aria-label="Contents">
+  <b>On this page</b>
+  <ol>
+    <li><a href="#need">What you need</a></li>
+    <li><a href="#install">Add the add-on</a></li>
+    <li><a href="#open">Open Luw.ai and sign in</a></li>
+    <li><a href="#first-render">Get your first render</a></li>
+    <li><a href="#archigpt">Design a building with ArchiGPT</a></li>
+    <li><a href="#point">Point and ask</a></li>
+    <li><a href="#help">Help</a></li>
+  </ol>
+</nav>
+
+<h2 id="need">What you need</h2>
+<ul class="need">
+  <li><b>Archicad 30</b> on Windows. Tested on Archicad 30.</li>
+  <li><b>A Luw.ai account.</b> Each render uses tokens from your account: 1 token for one image.</li>
+  <li><b>An internet connection.</b> The renders are made on Luw.ai's servers.</li>
+  <li><b>The Luw.ai add-on:</b> <code>Luw.ai-Archicad.zip</code>. <a href="https://github.com/Luvi-io/luw-plugins-releases/releases/latest/download/Luw.ai-Archicad.zip">Download it here</a>.</li>
+</ul>
+
+<h2 id="install">Add the add-on</h2>
+<ol class="steps">
+  <li>Unzip <code>Luw.ai-Archicad.zip</code>. Put the <code>Luw.ai</code> folder in it somewhere it can stay, for example in your Documents.</li>
+  <li>In Archicad, choose <span class="ui">Options › Add-On Manager</span>.</li>
+  <li>Under <i>Available Add-Ons</i>, click <span class="ui">Add</span> and pick <code>LuwAI.apx</code> in the <code>Luw.ai</code> folder. Close the Add-On Manager with <span class="ui">OK</span>.</li>
+</ol>
+<p>Archicad keeps the add-on from then on: the <b>Luw.ai</b> menu is there every time you open it.</p>
+
+<h2 id="open">Open Luw.ai and sign in</h2>
+<p>Open a project, then choose <span class="ui">Luw.ai › Luw.ai Panel</span> in the menu bar.</p>
+<figure>
+  <img src="img/archicad/menu.png" width="752" height="96" alt="Archicad's menu bar with the Luw.ai menu marked, between Window and Help.">
+</figure>
+<p>The Luw.ai panel opens at the right of the 3D window. It is the Luw.ai web app, made to work with Archicad. The first time, it opens floating: drag its title bar onto the right edge of Archicad's window to dock it there. Archicad keeps it where you put it. The same menu command closes it and opens it again.</p>
+<figure>
+  <img src="img/archicad/overview.jpg" width="1590" height="916" alt="Archicad with the Luw.ai panel docked at the right of the 3D window, showing Luw.ai's tools.">
+  <figcaption>The Luw.ai panel, docked in Archicad.</figcaption>
+</figure>
+<div class="note"><b>First time only:</b> sign in with your Luw.ai account in the panel. Archicad remembers you, so next time the panel opens ready to use.</div>
+
+<h2 id="first-render">Get your first render</h2>
+<ol class="steps">
+  <li>
+    <b>Set up your view.</b> Open the 3D window and frame it until you like the picture. What you see is what Luw.ai renders.
+    <div class="note"><b>Tip:</b> a shaded 3D style gives better renders than wireframe or hidden lines.</div>
+  </li>
+  <li>
+    <b>Click Render AI</b> on the panel's home page: your Archicad view is already in it. You don't need to save or export anything. Moved the camera? Click <span class="ui">Capture Archicad view</span> on the picture to take the new view.
+  </li>
+  <li>
+    <b>Choose options</b> if you like: <i>Time of Day</i>, <i>Lighting</i>, or a short <i>Prompt</i> such as “golden hour, warm light on the deck”. Or leave them on <i>Auto</i>.
+  </li>
+  <li>
+    <b>Click <span class="ui">Generate Image with AI</span>.</b> One image uses 1 token. Your render is ready in about a minute. Click it to open it.
+  </li>
+  <li>
+    <b>Compare and keep it.</b> Drag the slider to compare the render with your view, then click <span class="ui">Add to Archicad</span> at the top left.
+    <figure class="narrow">
+      <img src="img/archicad/result.png" width="520" height="704" alt="The finished render with a slider comparing it with the Archicad view. The Add to Archicad button at the top left is marked.">
+    </figure>
+  </li>
+  <li>
+    <b>That's it.</b> The render is now in your project on a worksheet of its own, ready to place on a layout. Archicad opens it in a new tab; your 3D window stays open in its tab. To remove the picture, press <kbd>Ctrl</kbd>+<kbd>Z</kbd> once.
+    <figure>
+      <img src="img/archicad/in-model.jpg" width="1590" height="916" alt="Archicad showing the render on a worksheet of its own, its tab next to the 3D window's tab, and the worksheet in the Project Map.">
+      <figcaption>The render on its worksheet, next to the 3D window's tab.</figcaption>
+    </figure>
+  </li>
+</ol>
+
+<h3>More tools</h3>
+<p>Open the menu (☰) at the top of the panel for more tools, such as interiors, exteriors, sketch to render and video. Most tools start with your Archicad view. Click a result to see it full size in a big window over Archicad. With <b>3DGen AI</b> you get a 3D model, and <span class="ui">Add to Archicad</span> brings it into your project as an object with its own texture, beside what is there.</p>
+
+<h2 id="archigpt">Design a building with ArchiGPT</h2>
+<p>ArchiGPT is Luw.ai's design assistant. In Archicad it builds what you describe straight into your project while you watch: walls with their openings, floors, roofs, doors, windows, stairs and furniture, each on its own layer (<i>Luw.ai Walls</i>, <i>Luw.ai Slabs</i>…), and the rooms' names on the plan.</p>
+<ol class="steps">
+  <li>
+    <b>Open ArchiGPT</b> from the home page of the Luw.ai panel.
+  </li>
+  <li>
+    <b>Say what you want.</b> Describe the building, or drag a photo of a plan you drew on paper into ArchiGPT and write something like “Apply this floorplan as a villa.” ArchiGPT builds it in Archicad: walls, rooms, doors and windows, the kitchen, furniture, a pool.
+    <figure>
+      <img src="img/archicad/archigpt.jpg" width="1590" height="916" alt="Archicad with a villa built by ArchiGPT: a pool, a deck with sunbeds and umbrellas, a lawn, and the conversation with its renders in the Luw.ai panel on the right.">
+      <figcaption>The villa in Archicad, and the conversation that built it.</figcaption>
+    </figure>
+  </li>
+  <li>
+    <b>Change it by talking.</b> “Give it a 35° gable roof”, “add a barbecue corner by the pool”, “lay out the sunbeds like this photo”. Only what changed is rebuilt. Select something in Archicad first and ArchiGPT knows what “this” means. It knows your own elements too: “move the wall I drew 2 m east”, “what else is in the project?”
+  </li>
+  <li>
+    <b>Change it yourself, too.</b> Move, rotate, mirror or delete what ArchiGPT built, or add elements of your own, whenever you like. Your changes stay when ArchiGPT builds again.
+  </li>
+  <li>
+    <b>Add materials.</b> “Light oak floors, white plaster walls, a dark grey metal roof.” ArchiGPT puts real Archicad surfaces with their pictures on the model, and can have Pattern AI make a texture just for it.
+  </li>
+  <li>
+    <b>Add what no library has.</b> “A bronze sculpture by the pool.” ArchiGPT designs it, 3DGen AI makes it a real 3D model, and it lands in your project.
+  </li>
+  <li>
+    <b>Set the scene.</b> “Save this view as Courtyard”, “the sun on 21 June at 17:00 in Istanbul, with shadows”, “cut the view at 1.5 m”. ArchiGPT keeps named views in the project, sets the project's location, date and time, and cuts the 3D window with a cutting plane.
+  </li>
+  <li>
+    <b>Render it.</b> Frame the 3D window and ask for a render, or ask ArchiGPT to go into every room and render each one. It shows what it will cost and waits for your <span class="ui">Approve</span>. Click a result to see it full size, or keep it in your project with <span class="ui">Add to Archicad</span>.
+  </li>
+</ol>
+<div class="note"><b>Undo:</b> each change ArchiGPT makes in Archicad is one step in Archicad's undo list. Press <kbd>Ctrl</kbd>+<kbd>Z</kbd> to take it back, or ask ArchiGPT to undo it.</div>
+<div class="note"><b>Hiding in Archicad:</b> Archicad hides by layer, so when you ask ArchiGPT to hide something, it goes on a hidden layer of Luw.ai's own, <i>Luw.ai Hidden</i>. “Show it again” puts it back on its own layer.</div>
+
+<h2 id="point">Point and ask</h2>
+<p>Ask about one part of your view: a chair, a window, a corner of the garden. ArchiGPT gets a picture of just that part.</p>
+<ol class="steps">
+  <li>
+    <b>Click the picture button</b> under ArchiGPT’s message box and choose <span class="ui">Point and ask</span>. <span class="ui">Upload</span> attaches a file as before, and you can drag a file from your computer into the panel too.
+    <figure class="narrow">
+      <img src="img/point-and-ask.png" width="364" height="206" alt="ArchiGPT’s picture button, open: Point and ask and Upload.">
+    </figure>
+  </li>
+  <li>
+    <b>Drag a box</b> around what you mean in the 3D window. The view darkens while you draw; <kbd>Esc</kbd> or a right click cancels, and a click without dragging takes the whole view.
+  </li>
+  <li>
+    <b>Ask.</b> That part of the view is attached to your message: “What style is this chair?”, “Suggest a lamp that goes with this corner.”
+  </li>
+</ol>
+<div class="note"><b>Changing objects:</b> to have ArchiGPT change something in Archicad, select it there first: ArchiGPT acts on the selection.</div>
+
+<h2 id="help">Help</h2>
+<dl class="help">
+  <dt>I don't see the Luw.ai menu.</dt>
+  <dd>Open <span class="ui">Options › Add-On Manager</span> and check that Luw.ai is in the list of available add-ons. If it isn't, add <code>LuwAI.apx</code> again, then restart Archicad.</dd>
+
+  <dt>The panel is empty or doesn't load.</dt>
+  <dd>Luw.ai needs the internet. Check your connection, then close the panel and open it again from the Luw.ai menu.</dd>
+
+  <dt>The picture in the panel is an old view.</dt>
+  <dd>Click <span class="ui">Capture Archicad view</span> on the picture.</dd>
+
+  <dt>Something went wrong.</dt>
+  <dd>Send us the file <code>%LOCALAPPDATA%\Luw.ai\archicad\plugin.log</code>.</dd>
+
+  <dt>How do I remove the add-on?</dt>
+  <dd>Open <span class="ui">Options › Add-On Manager</span>, remove Luw.ai from the list of available add-ons, restart Archicad, then delete the <code>Luw.ai</code> folder.</dd>
+</dl>
+
+<footer>
+  Luw.ai for Archicad 0.1.12 · Screenshots from Archicad 30 on Windows.
+</footer>
+
+</main>
+</body>
+</html>

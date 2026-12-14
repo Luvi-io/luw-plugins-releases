@@ -30,4 +30,4 @@ Every version, with its notes: the **[releases page](https://github.com/Luvi-io/
 - [AutoCAD: install the plug-in and get your first render](https://luvi-io.github.io/luw-plugins-releases/autocad.html)
 - [Archicad: add the add-on and get your first render](https://luvi-io.github.io/luw-plugins-releases/archicad.html)
 
-0.1.14 is a test release (AutoCAD 0.1.14; the other plugins are unchanged from 0.1.13). This repository holds only the installers and guides; the source code is not here.
+0.1.15 is a test release (Revit and 3ds Max 0.1.15, AutoCAD 0.1.14; the other plugins are unchanged from 0.1.13). This repository holds only the installers and guides; the source code is not here.
